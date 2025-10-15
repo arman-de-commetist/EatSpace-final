@@ -1,47 +1,31 @@
-import { useState } from "react";
+import React from "react";
 
 export default function About() {
-  const [booked, setBooked] = useState(false);
-
-  const handleBooking = () => {
-    setBooked(true);
-    setTimeout(() => setBooked(false), 3000); 
-  };
-
   return (
-    <div className="bg-gradient-to-b from-[#141414] to-[#1e1e1e] text-gray-200 min-h-screen flex flex-col items-center justify-center px-6 py-12">
-      <div className="max-w-3xl text-center space-y-6">
-        <h1 className="text-4xl md:text-5xl font-extrabold text-yellow-400 drop-shadow-lg">
-          О ресторане <span className="text-red-500">FoodZone</span>
-        </h1>
-
-        <p className="text-lg leading-relaxed text-gray-300">
-          Добро пожаловать в{" "}
-          <span className="text-red-500 font-semibold">FoodZone</span> —
-          место, где страсть к еде превращается в искусство. Мы создаём блюда
-          только из свежих ингредиентов и с любовью к каждому гостю.
+    <div className="min-h-screen bg-gradient-to-br from-[#1a1a1a] to-black text-white pt-24 pb-20 px-6">
+      <div className="max-w-4xl mx-auto text-center">
+        <h1 className="text-5xl font-bold text-orange-500 mb-6">О EatSpace</h1>
+        <p className="text-gray-300 text-lg leading-relaxed mb-8">
+          FoodZone — это место, где вкус, уют и атмосфера соединяются в одном
+          пространстве. Мы готовим только из свежих ингредиентов и с любовью 💛.
         </p>
 
-        <p className="text-lg text-gray-400">
-          🍕 Горячая пицца, 🍔 сочные бургеры, 🍰 нежные десерты —
-          всё, чтобы ваш визит стал незабываемым!
-        </p>
+        <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 shadow-xl border border-white/10">
+          <h2 className="text-2xl font-semibold mb-4 text-orange-400">
+            🍴 Наша миссия
+          </h2>
+          <p className="text-gray-300 mb-6">
+            Сделать каждый ваш визит незабываемым, будь то семейный ужин, встреча
+            с друзьями или романтический вечер.
+          </p>
 
-        <button
-          onClick={handleBooking}
-          className="mt-6 px-6 py-3 bg-yellow-500 text-black font-semibold rounded-xl shadow-lg hover:bg-yellow-400 hover:scale-105 transition-all duration-300"
-        >
-          Забронировать столик
-        </button>
-
-        {/* Анимация появления и исчезновения */}
-        {booked && (
-          <div
-            className="mt-6 text-green-400 text-lg font-semibold animate-fadeInOut"
-          >
-            ✅ Вы успешно забронировали столик в FoodZone!
-          </div>
-        )}
+          <h2 className="text-2xl font-semibold mb-4 text-orange-400">
+            📍 Где нас найти
+          </h2>
+          <p className="text-gray-300">
+            Мы находимся в сердце Алматы — ул. Абая 123. Добро пожаловать ❤️
+          </p>
+        </div>
       </div>
     </div>
   );
